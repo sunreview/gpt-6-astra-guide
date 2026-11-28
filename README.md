@@ -203,4 +203,15 @@ OpenAI 没有公开具体次数，只说明 Astra 比 Sol 更耗额度，用完�
 
 ---
 
+## 📌 想在国内开通 ChatGPT Plus？
+
+不需要国际信用卡，微信 / USDT 付款，自助充值到自己的账号，通常几分钟到账，全程不需要账号密码。
+
+- 👉 图文 + 视频教程：[ChatGPT Plus 充值保姆级教程](https://github.com/sunreview/ChatGPT-Plus-Recharge-Guide)
+- 👉 直接下单：[oksub.net](https://oksub.net/)
+
+更多教程：[ChatGPT 注册教程](https://github.com/sunreview/chatgpt-register-guide)、[ChatGPT 生图教程](https://github.com/sunreview/chatgpt-image-guide)
+
+---
+
 本文首发于 [OKSub](https://oksub.net)，原文地址：https://oksub.net/blog/gpt-6-astra-guide
